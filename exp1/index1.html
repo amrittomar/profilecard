@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Profile Card</title>
+
+<style>
+@import url();
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background-color: #111827;
+  width: 320px;
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+  color: #d1d5db;
+  text-align: center;
+  position: relative;
+}
+
+.pro-badge {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  background: linear-gradient(135deg, #8b5cf6, #22d3ee);
+  color: #0f172a;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+.profile-img-wrapper {
+  border: 3px solid #22d3ee;
+  border-radius: 50%;
+  padding: 5px;
+  width: 115px;
+  height: 115px;
+  margin: 10px auto 18px;
+}
+
+.profile-img-wrapper img {
+  border-radius: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.name {
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: #f9fafb;
+}
+
+.location {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  margin: 6px 0 14px;
+  color: #9ca3af;
+  text-transform: uppercase;
+}
+
+.description {
+  font-size: 0.9rem;
+  margin-bottom: 22px;
+  line-height: 1.5;
+  color: #cbd5e1;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 26px;
+}
+
+.btn-message {
+  background: linear-gradient(135deg, #22d3ee, #38bdf8);
+  border: none;
+  padding: 10px 28px;
+  color: #020617;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-message:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.btn-following {
+  border: 2px solid #8b5cf6;
+  background: transparent;
+  padding: 10px 26px;
+  color: #8b5cf6;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.skills-label {
+  text-align: center;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #6b7280;
+  margin-bottom: 10px;
+  letter-spacing: 0.2em;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.skill {
+  font-size: 0.8rem;
+  border: 1px solid #374151;
+  padding: 6px 14px;
+  border-radius: 20px;
+  color: #e5e7eb;
+  background-color: #020617;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <div class="pro-badge">PRO</div>
+
+  <div class="profile-img-wrapper">
+    <img src="WhatsApp Image 2026-02-05 at 3.56.05 PM.jpeg" alt="Amrit Tomar">
+  </div>
+
+  <div class="name">Amrit Tomar</div>
+  <div class="location">Chandigarh, India</div>
+
+  <div class="description">
+    Creative Front-End Developer focused on building modern, fast and user-friendly web interfaces.
+  </div>
+
+  <div class="buttons">
+    <button class="btn-message">Contact</button>
+    <button class="btn-following">Followed</button>
+  </div>
+
+  <div class="skills-label">SKILL SET</div>
+  <div class="skills">
+    <div class="skill">UI / UX Design</div>
+    <div class="skill">HTML5</div>
+    <div class="skill">CSS3</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">React.js</div>
+    <div class="skill">Node.js</div>
+  </div>
+</div>
+
+</body>
+</html>
